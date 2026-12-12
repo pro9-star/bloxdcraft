@@ -1,6 +1,8 @@
 # BloxdCraft
 
-**Play:** https://pro9-star.github.io/bloxdcraft/
+**Play:** https://bloxdcraft.com
+
+Configure the domain's DNS for GitHub Pages and enable Pages in repository settings before the custom URL is live.
 
 A self-contained first-person voxel browser game. Explore One Block, Survival, Creative, Parkour, Evil Tower, SkyWars, and Bed Wars maps; mine and place blocks; earn XP and coins; unlock free skins; and climb ranks. Inventory and your Survival/Creative world edits are saved in your browser.
 
