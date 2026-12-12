@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111522">
+    <title>BloxdCraft — Build your legend</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="world" aria-label="First-person BloxdCraft block world"></canvas>
+      <div class="hud">
+        <div class="topline">
+          <div class="brand"><span class="brand-cube">▦</span><span class="brand-name">BLOXD<span>CRAFT</span></span></div>
+          <div class="world-label" id="biome">GREEN MEADOWS</div>
+          <div class="survival-status" id="survival-status" hidden></div>
+          <nav class="nav" aria-label="Game modes">
+            <button class="active" data-mode="oneblock">ONE BLOCK</button>
+            <button data-mode="bedwars">BED WARS</button>
+            <button data-panel="worlds">WORLDS</button>
+            <button data-panel="inventory">INVENTORY</button>
+            <button data-panel="skins">SKINS</button>
+            <button data-panel="ranks">RANKS</button>
+          </nav>
+          <div class="top-right">
+            <span class="pill" id="day-cycle">☀️ Day</span>
+            <span class="pill" id="xp">0 XP</span>
+            <span class="pill" id="coins">0 ✦</span>
+            <button class="profile" data-panel="skins"><span class="avatar">🧑‍🌾</span><span id="rank">Rookie</span></button>
+          </div>
+        </div>
+        <div class="crosshair" aria-hidden="true"></div>
+        <div class="cursor-hint" id="cursor-hint">Click the world to play · WASD to move · mouse to look</div>
+        <div class="toast" id="toast" role="status" aria-live="polite"></div>
+        <div class="hotbar" id="hotbar" aria-label="Block hotbar"></div>
+        <div class="help">WASD move &nbsp;·&nbsp; SPACE jump &nbsp;·&nbsp; LEFT CLICK mine &nbsp;·&nbsp; RIGHT CLICK place &nbsp;·&nbsp; 1–7 select block &nbsp;·&nbsp; E inventory &nbsp;·&nbsp; F eat apple &nbsp;·&nbsp; M worlds &nbsp;·&nbsp; ESC release mouse</div>
+      </div>
+      <div class="panel" id="panel"></div>
+      <div class="no-webgl" id="no-webgl" hidden><div><h2>3D graphics aren't available</h2><p>Try opening BloxdCraft in a browser with WebGL enabled.</p></div></div>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
